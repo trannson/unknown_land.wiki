@@ -1,3 +1,5 @@
+# Herní manuál
+
 Hráč se objeví na první planetě jménem _Oranis_. Hráč může otevřít navigaci rakety, ale má ze začátku objevenou pouze jedinou planetu a to _Oranis_. Na planetě bude hledat budovu příšer. Jestliže najde dveře do budovy, může do ni vstoupit. Zde si může vybrat, jakou místnost navštíví. Náhodně se budou v pokojích objevovat itemy, ale i příšery. Příšery pronásledují hráče a útočí do něho. Hráč ztrácí **životy**, jestliže bude trefen příšerou. Na začátku má hráč **120** životů, které má vykreslený v levém horním rohu obrazovky spolu s **s počtem mincí**.
 
 Většina itemů budou zbytečná, půjdou jen prodat. Itemy se zvedají pomocí tlačítka **F** a ukládají se do **inventáře**. Hráč s klasickým inventářem bude mít **8 slotů**. Hráč krade příšerám věci, které může prodat, a pak si za to může něco koupit.
@@ -29,4 +31,4 @@ Jestliže hráč zabije **Necromancera** vyhraje. Zobrazení se mu obrazovka s n
 
 
 
-[zpět na Home](https://gitlab.fel.cvut.cz/B232_B0B36PJV/transonn/-/wikis/Home)
+[zpět na Home](https://github.com/trannson/unknown_land/wiki)
