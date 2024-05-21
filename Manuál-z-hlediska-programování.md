@@ -1,3 +1,5 @@
+# Technická dokumentace
+
 **Package**
 
 **entities**
@@ -243,5 +245,5 @@ Zde inicializuje gameView. Rozšiřuje třídu **APPLICATION**
 - metoda _stopGameLoop_ - zavolá metodu _stop_, která přepisuje **ANIMATIONTIMER** stop. Ta zastaví game loop thread a zároveň thread na herní čas. Metoda _stop_ se zavolá také, když zavřeme pomocí _gameView.close_ a nebo když klikneme na křížek v pravém horním rohu obrazovky hry.
 
 
-[zpět na Home](https://gitlab.fel.cvut.cz/B232_B0B36PJV/transonn/-/wikis/Home)
+[zpět na Home](https://github.com/trannson/unknown_land/wiki)
 
